@@ -1,0 +1,6 @@
+.env
+credentials.json
+venv11/
+logs/
+my_airflow_logs.txt
+__pycache__/
